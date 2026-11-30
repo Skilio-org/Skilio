@@ -3,12 +3,14 @@
 # Skilio — Freelancer Marketplace Platform
 
 [![Live Production](https://img.shields.io/badge/Production-skilio.works-success.svg)](https://skilio.works)
+[![Presentation](https://img.shields.io/badge/Presentation-Figma%20Slides-B8EF0D.svg)](https://www.figma.com/deck/DB7D5ALMKbPHAXOBPMX8Pe/Skilio?node-id=0-1&t=M7oIFKAxnI10fIM0-1)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Skilio is a full-stack, production-grade freelancer marketplace connecting independent professionals with clients. Built as the final capstone project (`ft_transcendence`) for the 42 Common Core curriculum, Skilio provides a complete end-to-end platform with dual-role accounts, real-time messaging, secure cloud infrastructure, and automated disaster recovery.
 
 - **Live Production Application:** [https://skilio.works](https://skilio.works)
 - **Live System Telemetry:** [https://grafana.skilio.works](https://grafana.skilio.works)
+- **Project Presentation (Slides):** [View on Figma Slides](https://www.figma.com/deck/DB7D5ALMKbPHAXOBPMX8Pe/Skilio?node-id=0-1&t=M7oIFKAxnI10fIM0-1)
 
 ---
 
